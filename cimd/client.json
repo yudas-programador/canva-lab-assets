@@ -1,0 +1,8 @@
+{
+  "client_id": "https://raw.githubusercontent.com/yudas-programador/canva-lab-assets/main/cimd/client.json",
+  "client_name": "yud4s-cimd-lab",
+  "redirect_uris": ["https://dcb35q0imvm7updsk8cgxu5r41gwwt54u.oast.live/cb"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
